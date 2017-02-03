@@ -1,3 +1,5 @@
-**push -u origin master** to push files.
-
-When you make modifications run **git status** which gives you the list of files modified, add them using **git add** for everything or you can specify each file individually, then **git commit -m <message>** and finally, git **push -u origin master**
+# updater branche en cours
+git status -> affiche la liste des fichiers modifiés 
+git add * -> sélectionne tous les fichiers modifiés 
+git commit -m "message" -> ajoute un message à ton commit
+git push -> update branche
